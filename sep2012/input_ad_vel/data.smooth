@@ -10,6 +10,7 @@
  smooth2Dsize(1)=0,
  smooth2Dfilter(1)=0,
 # and for 3D
+# T and S
  smooth3Dnbt(1)=3000,
  smooth3D_Lx0(1)=250000.,
  smooth3D_Ly0(1)=60000.,
@@ -19,4 +20,15 @@
  smooth3DtypeZ(1)=1,
  smooth3DsizeZ(1)=0,
  smooth3Dfilter(1)=0,
+# U and V
+ smooth3Dnbt(2)=5000,
+ smooth3D_Lx0(2)=500000.,
+ smooth3D_Ly0(2)=120000.,
+ smooth3D_Lz0(2)=5.,
+ smooth3DtypeH(2)=1,
+ smooth3DsizeH(2)=0,
+ smooth3DtypeZ(2)=1,
+ smooth3DsizeZ(2)=0,
+ smooth3Dfilter(2)=0,
+
  /
