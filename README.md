@@ -6,4 +6,4 @@ Use [mitgcm-assim](https://github.com/eldavenport/mitgcm-assim) to analyze cost 
 
 readme describes the assimilation process.
 
-[DOI](10.5281/zenodo.25213052) 
+[![DOI](https://zenodo.org/badge/github/1047116215.svg)](https://doi.org/10.5281/zenodo.25213051)
